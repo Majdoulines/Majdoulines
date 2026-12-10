@@ -1,48 +1,68 @@
-# Hi, I'm Majdouline 👋
+<div align="center">
 
-**Full-stack developer in progress, with a strong interest in data and AI.**
-I build backend services in Java / Spring Boot, web interfaces in vanilla JavaScript, and AI applications with Python and LLMs.
+# Majdouline Selmani
 
----
+<a href="https://github.com/Majdoulines">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+JavaScript;Building+AI+apps+with+Python+%26+LLMs;Turning+messy+data+into+insights" alt="Typing animation" />
+</a>
 
-## 🛠️ Tech stack
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majdouline-s)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Majdoulines)
 
-**Backend:** Java 21 · Spring Boot · Spring Security (JWT) · Spring Data JPA · OpenFeign · Maven
-**Frontend:** HTML5 · CSS3 · JavaScript
-**Data & AI:** Python · Pandas · Matplotlib · LangChain · Pinecone · Hugging Face · Streamlit
-**Tools:** Git & GitHub · VS Code · IntelliJ IDEA
-
----
-
-## 🚀 Featured projects
-
-### 💳 [payment-service](https://github.com/Majdoulines/payment-service)
-Payment microservice for a marketplace, built with Spring Boot.
-Handles payments, refunds, seller payouts and commission calculation, backed by a double-entry ledger.
-Secured with JWT, integrated with the user and order services through Feign, and covered by unit and integration tests.
-`Java` `Spring Boot` `JWT` `JPA` `Microservices`
-
-### 🩺 [Medical Chatbot (Generative AI)](https://github.com/Majdoulines/Medical-Chatbot-Generative-AI)
-RAG chatbot that answers medical questions from a reference textbook and shows the sources it used.
-Uses Hugging Face embeddings, a Pinecone vector store and a Groq-hosted LLM, served through a Streamlit interface.
-`Python` `LangChain` `RAG` `Pinecone` `Streamlit`
-
-### ⚡ [QuizWeb](https://github.com/Majdoulines/QuizWeb)
-Interactive web development quiz in vanilla JavaScript, with a timer, speed-based scoring, instant feedback, a light/dark theme and full keyboard and screen-reader support.
-`JavaScript` `HTML` `CSS` `Accessibility`
+</div>
 
 ---
 
-## 🔭 What's next
+### ⚡ About me
 
-- 🌐 **A full-stack application:** a complete web app with a Spring Boot backend, a modern frontend, a database and deployment.
-- 🧹 **A large data cleaning project:** a real-world messy dataset, cleaned, analyzed and visualized from start to finish.
-- 🎮 **Game development with Python:** small games built with Pygame.
+```yaml
+role:       Full-Stack Developer
+focus:      [Backend with Java & Spring Boot, Web interfaces, Data & AI]
+building:   Microservices, RAG chatbots, interactive web apps
+learning:   Full-stack architecture, data engineering, game dev with Python
+open_to:    Internships, collaborations and code reviews
+```
 
 ---
 
-## 📫 Let's connect: https://www.linkedin.com/in/majdoulineselmani/
+### 🛠️ Tech stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Majdouline%20Selmani-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/majdouline-s)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,js,html,css,python,git,github,vscode,idea&perline=11" alt="Tech stack" />
+</p>
 
-I'm open to internships, collaborations and feedback on my projects.
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square&logoColor=white" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 💳 **[payment-service](https://github.com/Majdoulines/payment-service)** | Payment microservice for a marketplace: payments, refunds, seller payouts and commissions, tracked in a ledger. JWT security, Feign integrations with the user and order services, unit and integration tests. | Java 21 · Spring Boot · JPA · JWT |
+| 🩺 **[Medical Chatbot](https://github.com/Majdoulines/Medical-Chatbot-Generative-AI)** | RAG chatbot that answers medical questions from a reference textbook and cites the passages it used. | Python · LangChain · Pinecone · Groq · Streamlit |
+| ⚡ **[QuizWeb](https://github.com/Majdoulines/QuizWeb)** | Interactive web dev quiz with a timer, speed-based scoring, instant feedback, light/dark theme and full keyboard and screen-reader support. | JavaScript · HTML · CSS |
+
+---
+
+### 🔭 Roadmap
+
+- [ ] 🌐 **Full-stack application:** Spring Boot API, modern frontend, database and live deployment
+- [ ] 🧹 **Large-scale data cleaning project:** a real-world messy dataset, cleaned, analyzed and visualized end to end
+- [ ] 🎮 **Game development with Python:** small games built with Pygame
+
+---
+
+<div align="center">
+
+**Always building. Always learning.**
+💬 Got a project, an internship or feedback? [Let's talk on LinkedIn.](https://www.linkedin.com/in/majdouline-s)
+
+</div>
